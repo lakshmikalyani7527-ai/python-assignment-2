@@ -26,4 +26,4 @@ print("\nLowest Scorer:", names[lowest_index])
 print("Lowest Marks:", marks[lowest_index])
 
 print("\nClass Average:", average)
-print("Students Above Average:", above_average)
+print("Students Above Average:", above_average) 
